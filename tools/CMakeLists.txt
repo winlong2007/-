@@ -1,0 +1,3 @@
+add_executable(mock_angle_control mock_angle_control.cpp)
+
+target_compile_features(mock_angle_control PRIVATE cxx_std_20)
